@@ -60,20 +60,35 @@ export const markup = `
 
   <!-- HERO -->
   <section id="hero">
-    <p class="h-names">Tolu &amp; Seyi</p>
-    <p class="h-kicker">are expecting a little one</p>
-    <h1 class="h-title"><span>Boy</span> <span class="or">or</span> <span><em>Girl?</em></span></h1>
-    <div class="h-art">
-      <img class="cluster" src="/img/neutral.webp" alt="Neutral balloon cluster">
-      <img class="bear" src="/img/bear.webp" alt="">
+    <div class="h-photo">
+      <img src="/img/hero.jpg" alt="Tolu and Seyi">
+      <div class="h-over">
+        <p class="h-kicker">Mum &amp; Dad to be</p>
+        <p class="h-names">Tolu <span>&amp;</span> Seyi</p>
+        <p class="h-date">16 · 01 · 2027</p>
+        <a class="h-btn" href="#story">View invitation <svg><use href="#i-down"/></svg></a>
+      </div>
     </div>
+    <h1 class="h-title"><span>Boy</span> <span class="or">or</span> <span><em>Girl?</em></span></h1>
     <p class="h-sub">Join us as we find out who is joining our little family.</p>
     <div class="pills">
       <span class="pill"><svg><use href="#i-cal"/></svg>Sat, 16 Jan 2027</span>
       <span class="pill"><svg><use href="#i-clock"/></svg>2:00 PM</span>
       <span class="pill"><svg><use href="#i-pin"/></svg>Lekki, Lagos</span>
     </div>
-    <div class="cue">Scroll<i></i></div>
+  </section>
+
+  <!-- OUR STORY -->
+  <section id="story">
+    <p class="eyebrow rv">Our story</p>
+    <h2 class="rv">Two became <em>three</em></h2>
+    <div class="story">
+      <div class="s-photo rv"><img src="/img/story.jpg" alt="Tolu and Seyi"></div>
+      <blockquote class="s-quote card rv">
+        <p>"We prayed for you long before we knew your name. Now we're counting the days until we hold you."</p>
+        <cite>Tolu &amp; Seyi</cite>
+      </blockquote>
+    </div>
   </section>
 
   <!-- DETAILS -->
@@ -90,7 +105,7 @@ export const markup = `
     <div class="card rows rv">
       <div class="row"><span class="ico"><svg><use href="#i-cal"/></svg></span><div><small>When</small><b>Saturday, 16 January 2027</b><p>2:00 PM – 6:00 PM</p></div></div>
       <div class="row"><span class="ico"><svg><use href="#i-pin"/></svg></span><div><small>Where</small><b>The Garden Loft</b><p>14 Admiralty Way, Lekki Phase 1, Lagos</p></div></div>
-      <div class="row"><span class="ico"><svg><use href="#i-shirt"/></svg></span><div><small>Dress code</small><b>Wear your guess</b><p>Pink for Team Girl, blue for Team Boy. Can't decide? Wear cream.</p></div></div>
+      <div class="row"><span class="ico"><svg><use href="#i-shirt"/></svg></span><div><small>Dress code</small><b>Wear your guess</b><p>Pink for Team Girl, blue for Team Boy. Can't decide? Wear cream.</p><div class="chips"><i style="background:#d7a2ad"></i><i style="background:#93afc8"></i><i style="background:#efe6d8"></i><i style="background:#b38f55"></i></div></div></div>
     </div>
     <div class="btns rv">
       <a class="btn" id="calBtn" target="_blank" rel="noopener"><svg><use href="#i-cal"/></svg>Save the date</a>
@@ -134,6 +149,28 @@ export const markup = `
       <div class="course"><h4>To drink</h4><ul>
         <li>Chapman &amp; zobo</li><li>Fresh fruit mocktails</li><li>Soft drinks &amp; water</li></ul></div>
       <p class="mnote">Any allergies? Let the hosts know before the day.</p>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section id="rsvp">
+    <p class="eyebrow rv">Kindly respond</p>
+    <h2 class="rv">Will you <em>be there?</em></h2>
+    <p class="lead rv">Please let us know by Saturday, 9 January.</p>
+    <div class="card rsvp rv" id="rForm">
+      <div class="r-photo"><img src="/img/bump.jpg" alt=""></div>
+      <input class="field" id="rName" placeholder="Your full name" autocomplete="name" aria-label="Your full name">
+      <div class="r-count"><span>Number of guests</span><div><button type="button" data-d="-1" aria-label="Fewer guests">−</button><b id="rCount">1</b><button type="button" data-d="1" aria-label="More guests">+</button></div></div>
+      <div class="r-btns">
+        <button class="btn" id="rYes"><svg><use href="#i-check"/></svg>Yes, I'll be there</button>
+        <button class="btn ghost" id="rNo">Sorry, I can't make it</button>
+      </div>
+    </div>
+    <div class="card r-done" id="rDone" hidden>
+      <span class="r-tick"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-16"/></svg></span>
+      <b id="rTitle"></b>
+      <p id="rMsg"></p>
+      <button class="r-edit" id="rEdit">Change my answer</button>
     </div>
   </section>
 
